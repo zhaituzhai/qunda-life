@@ -1,0 +1,40 @@
+server:
+  port: 8997
+
+spring:
+  datasource:
+    url: jdbc:sqlite:${user.dir}/rubber_factory.db
+    driver-class-name: org.sqlite.JDBC
+  mvc:
+    static-path-pattern: /**
+
+# SpringDoc / Knife4j 通用配置
+springdoc:
+  api-docs:
+    enabled: true           # 是否启用 API 文档
+    path: /v3/api-docs      # API 文档的路径
+  swagger-ui:
+    path: /swagger-ui.html  # Swagger UI 的路径
+  packages-to-scan: com.rubber.factory.controller # 扫描的 Controller 包路径
+  default-flat-param-object: true # 参数扁平化处理
+
+# Knife4j 增强配置 (如果选了方案一才需要)
+knife4j:
+  enable: true              # 开启增强功能
+  setting:
+    language: zh_cn         # 中文显示
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+  global-config:
+    db-config:
+      id-type: assign_id
+      logic-delete-field: deleted
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+
+logging:
+  level:
+    com.rubber.factory: debug

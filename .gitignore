@@ -1,0 +1,33 @@
+# IDE
+.idea/
+*.iml
+.codeartsdoer/
+
+# Java
+*.class
+*.log
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+replay_pid*
+
+# Maven
+backend/target/
+
+# Node
+node_modules/
+dist/
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+# SQLite
+*.db
+
+# Static (built from frontend)
+backend/src/main/resources/static/
+

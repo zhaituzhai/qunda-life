@@ -1,0 +1,9 @@
+package com.rubber.factory.mapper;
+
+import com.baomidou.mybatisplus.core.mapper.BaseMapper;
+import com.rubber.factory.entity.Partner;
+import org.apache.ibatis.annotations.Mapper;
+
+@Mapper
+public interface PartnerMapper extends BaseMapper<Partner> {
+}
